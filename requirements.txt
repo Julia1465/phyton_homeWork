@@ -1,1 +1,3 @@
 pytest==9.1.1
+SQLAlchemy
+psycopg2-binary
